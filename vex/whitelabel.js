@@ -1,7 +1,6 @@
 const APP = Object.freeze({
-    name: "Unmanned",
-    logo: "https://cdn.unmanned.team/img/unmanned.png",
-    client: "2314edi18c3o3t8sroh2u2hucf",
+    name: "Habit",
+    logo: "https://cycurion.com/logo-square.png",
     theme: Object.freeze({
         "surface": "#ffffff",
         "surface-alt": "#f2f2f2",
@@ -9,8 +8,8 @@ const APP = Object.freeze({
         "text-body": "#0b0c0d",
         "text-faint": "#c4c4c4",
         "font-sans": "'Inter', system-ui, sans-serif",
-        "brand": "#e01280",
-        "accent": "rgba(224,18,128,0.45)"
+        "brand": "#1F6FD6",
+        "accent": "rgba(31, 111, 214, 0.45)",
     })
 });
 
