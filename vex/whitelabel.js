@@ -1,7 +1,7 @@
 const APP = Object.freeze({
     name: "Habit",
     logo: "https://cycurion.com/logo-square.png",
-    client: " 442mbrf36pd694d3gbr381kn0h",
+    client: "442mbrf36pd694d3gbr381kn0h",
     theme: Object.freeze({
         "surface": "#ffffff",
         "surface-alt": "#f2f2f2",
